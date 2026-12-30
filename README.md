@@ -29,3 +29,10 @@ The archive can be used for offline browsing, AI training, knowledge bases, soft
 Download the latest WACZ file from Releases and open it with [ReplayWeb.page](https://replayweb.page/).
 
 Original content belongs to Paradox Interactive and the wiki contributors. CC BY-SA 3.0 applies to content published under that license.
+
+
+## 许可范围 / License scope
+
+[CC0 1.0](LICENSE) 仅适用于 LeonIdris 有权独立授权的原创说明及存档整理成果，不覆盖 WACZ 中的原站页面、图片或其他第三方内容。原内容的署名和许可要求保持不变。
+
+CC0 applies only to original documentation and independent archival contributions that LeonIdris may dedicate. Archived wiki pages and third-party materials retain their original terms.
